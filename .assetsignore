@@ -1,0 +1,13 @@
+# Arquivos que NÃO são publicados como parte do site
+.git
+.gitignore
+.assetsignore
+.dev.vars*
+.wrangler
+.claude
+.DS_Store
+node_modules
+docs
+src
+wrangler.toml
+assets/images/html-head-snippet.*

@@ -1,8 +1,20 @@
-# Configuração do Cloudflare Pages (site estático + Pages Functions em functions/)
+# Cloudflare Worker: site estático (arquivos da raiz) + API do formulário (src/)
 name = "saltotecnologia"
-pages_build_output_dir = "."
+main = "src/index.js"
 compatibility_date = "2026-12-01"
 
-# Variáveis não secretas. O token da API fica como secret (ver docs/configuracao-email.md).
+# Arquivos públicos do site. O que não deve ser publicado está em .assetsignore.
+[assets]
+directory = "."
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+
+# Remetente dos e-mails do formulário (precisa ser do domínio habilitado no Email Service).
 [vars]
-CF_EMAIL_FROM = "contato@saltotecnologia.com.br"
+CF_EMAIL_FROM = "site@saltotecnologia.com.br"
+
+# Envio nativo do Cloudflare Email Service: sem token de API.
+# Só permite enviar para o e-mail de contato da empresa.
+[[send_email]]
+name = "EMAIL"
+allowed_destination_addresses = ["contato@saltotecnologia.com.br"]

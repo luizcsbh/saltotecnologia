@@ -125,7 +125,7 @@ export async function onRequestPost({ request, env }) {
     return respond(400, "Selecione uma opção válida para o tipo de serviço.");
   }
 
-  if (!env.CF_EMAIL_ACCOUNT_ID || !env.CF_EMAIL_API_TOKEN || !env.CF_EMAIL_FROM) {
+  if (!env.EMAIL || !env.CF_EMAIL_FROM) {
     console.error("Email sending configuration is missing.");
     return respond(503, "O envio de mensagens não está disponível no momento.");
   }
@@ -143,32 +143,16 @@ export async function onRequestPost({ request, env }) {
     message,
   ].join("\n");
 
-  let emailResponse;
   try {
-    emailResponse = await fetch(
-      `https://api.cloudflare.com/client/v4/accounts/${encodeURIComponent(env.CF_EMAIL_ACCOUNT_ID)}/email/sending/send`,
-      {
-        method: "POST",
-        headers: {
-          Authorization: `Bearer ${env.CF_EMAIL_API_TOKEN}`,
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify({
-          to: RECIPIENT,
-          from: env.CF_EMAIL_FROM,
-          subject: "Nova solicitação de contato pelo site",
-          text,
-          headers: { "Reply-To": email },
-        }),
-      },
-    );
+    await env.EMAIL.send({
+      to: RECIPIENT,
+      from: env.CF_EMAIL_FROM,
+      replyTo: email,
+      subject: "Nova solicitação de contato pelo site",
+      text,
+    });
   } catch (error) {
-    console.error("Email Sending API request failed.", error);
-    return respond(503, "Não foi possível enviar sua mensagem agora. Tente novamente mais tarde.");
-  }
-
-  if (!emailResponse.ok) {
-    console.error("Email Sending API returned an error.", emailResponse.status);
+    console.error("Email sending failed.", error?.code || error?.name, error?.message);
     return respond(503, "Não foi possível enviar sua mensagem agora. Tente novamente mais tarde.");
   }
 
