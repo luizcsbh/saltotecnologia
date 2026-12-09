@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="190" height="190" viewBox="0 0 190 190" role="img" aria-labelledby="title">
+  <title id="title">Salto Tecnologia</title>
+  <g transform="translate(29 7) scale(1 .93)">
+    <g transform="translate(0 190) scale(1 -1)">
+      <path d="M91 145 L121 130 L121 157 C121 164 115 167 115 167 L91 179 Z" fill="#0047AB"/>
+      <path d="M18 103 L112 58 C121 54 121 65 121 65 L121 91 C121 98 115 101 115 101 L21 147 C12 151 12 140 12 140 L12 114 C12 107 18 103 18 103 Z" fill="#00A86B"/>
+      <path d="M18 50 L112 5 C121 1 121 12 121 12 L121 39 C121 45 115 48 115 48 L21 94 C12 98 12 87 12 87 L12 61 C12 54 18 50 18 50 Z" fill="#0047AB"/>
+    </g>
+  </g>
+</svg>

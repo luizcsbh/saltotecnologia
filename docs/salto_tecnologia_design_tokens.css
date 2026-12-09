@@ -1,0 +1,29 @@
+:root {
+  /* Salto Tecnologia — identidade visual v1.0 */
+  --salto-navy: #003366;
+  --salto-cobalt: #0047AB;
+  --salto-emerald: #00A86B;
+  --salto-light-blue: #ADD8E6;
+  --salto-white: #FFFFFF;
+  --salto-gray-50: #F8FAFC;
+  --salto-gray-500: #64748B;
+  --salto-gray-700: #334155;
+  --salto-ink: #0F172A;
+
+  --color-primary: var(--salto-navy);
+  --color-secondary: var(--salto-cobalt);
+  --color-accent: var(--salto-emerald);
+  --color-background: var(--salto-gray-50);
+  --color-surface: var(--salto-white);
+  --color-text: var(--salto-ink);
+  --color-muted: var(--salto-gray-500);
+
+  --font-heading: "Montserrat", "Inter", Arial, sans-serif;
+  --font-body: "Roboto", "Inter", Arial, sans-serif;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --shadow-card: 0 12px 32px rgba(0, 51, 102, 0.10);
+  --container-max: 1200px;
+}

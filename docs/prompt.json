@@ -1,0 +1,712 @@
+# SALTO TECNOLOGIA — PROMPT INSTITUCIONAL V3.0
+
+**Documento:** Desenvolvimento de identidade visual e site institucional  
+**Referência:** briefing_salto_tecnologia.pdf  
+**Empresa:** Salto Tecnologia Ltda.  
+**Localização:** Belo Horizonte – MG  
+**Domínio pretendido:** saltotecnologia.com.br
+
+```json
+{
+  "project": {
+    "name": "Salto Tecnologia",
+    "legal_name": "Salto Tecnologia Ltda.",
+    "version": "3.0",
+    "type": "Brand Identity and Institutional Website",
+    "language": "pt-BR",
+    "market": "B2B",
+    "location": "Belo Horizonte, Minas Gerais, Brasil",
+    "domain": "saltotecnologia.com.br",
+    "domain_status": "Disponibilidade e titularidade pendentes de confirmação",
+    "objective": "Criar uma identidade visual exclusiva e um site institucional premium para posicionar a Salto Tecnologia como empresa especializada em desenvolvimento de software sob encomenda, consultoria tecnológica, sustentação de sistemas legados e modernização de aplicações."
+  },
+  "source_of_truth": {
+    "primary_document": "briefing_salto_tecnologia.pdf",
+    "priority": "As informações institucionais do briefing devem prevalecer sobre textos comerciais genéricos ou sugestões anteriores.",
+    "rules": [
+      "Preservar missão, visão e valores definidos no briefing.",
+      "Não modificar o posicionamento essencial da empresa.",
+      "Não inventar informações institucionais.",
+      "Diferenciar informações confirmadas de sugestões criativas.",
+      "Solicitar aprovação para alterações relevantes na identidade."
+    ]
+  },
+  "institutional_briefing": {
+    "introduction": "A Salto Tecnologia Ltda. é uma empresa de Belo Horizonte especializada em desenvolvimento de software sob encomenda e sustentação de sistemas legados. Sua identidade deve refletir tecnologia, modernidade, sofisticação, confiança e capacidade de conectar o legado à inovação.",
+    "mission": "Transformar processos empresariais em soluções digitais eficientes, desenvolvendo sistemas personalizados que atendem com precisão às necessidades de cada cliente. Também nos dedicamos à sustentação de sistemas legados, garantindo estabilidade e evolução contínua das operações tecnológicas das empresas.",
+    "vision": "Ser reconhecida nacionalmente como referência em soluções tecnológicas sob medida, impulsionando a transformação digital de empresas por meio da inovação, confiabilidade e excelência no atendimento. Queremos ser a ponte entre o legado e o futuro das organizações.",
+    "values": [
+      "Compromisso com a qualidade e entrega de valor",
+      "Transparência nas relações com clientes e parceiros",
+      "Inovação com responsabilidade",
+      "Respeito à história tecnológica dos nossos clientes e valorização do legado",
+      "Agilidade com solidez técnica",
+      "Foco em soluções que realmente fazem a diferença"
+    ],
+    "target_audience": [
+      "Empresas de médio e grande porte",
+      "Startups em fase de crescimento",
+      "Instituições que necessitam modernizar sistemas legados",
+      "Organizações que precisam desenvolver soluções digitais personalizadas"
+    ],
+    "target_sectors": [
+      "Saúde",
+      "Educação",
+      "Logística",
+      "Finanças",
+      "Gestão pública"
+    ],
+    "differentials": [
+      "Forte expertise na sustentação e modernização de sistemas legados",
+      "Desenvolvimento sob medida, considerando as particularidades de cada cliente",
+      "Atendimento consultivo e próximo",
+      "Equipe qualificada e experiência em projetos críticos",
+      "Capacidade de integrar inovação com estabilidade técnica"
+    ],
+    "keywords": [
+      "Inovação",
+      "Confiança",
+      "Modernidade",
+      "Segurança",
+      "Agilidade",
+      "Transformação",
+      "Tecnologia sob medida",
+      "Conectividade",
+      "Soluções inteligentes",
+      "Sustentação"
+    ]
+  },
+  "brand_positioning": {
+    "category": "Consultoria em Tecnologia e Engenharia de Software",
+    "core_concept": "A ponte entre o legado e o futuro.",
+    "primary_slogan": "Tecnologia que evolui. Engenharia que transforma.",
+    "secondary_message": "Respeitamos o que funciona. Transformamos o que pode evoluir.",
+    "brand_promise": "Apoiar empresas na evolução tecnológica de seus negócios, desenvolvendo soluções sob medida e garantindo a continuidade e modernização de aplicações.",
+    "personality": [
+      "Confiável",
+      "Inovadora",
+      "Técnica",
+      "Consultiva",
+      "Moderna",
+      "Sólida",
+      "Próxima do cliente"
+    ],
+    "communication_positioning": "A Salto Tecnologia não deve ser apresentada apenas como uma desenvolvedora de sistemas. Sua comunicação deve demonstrar capacidade de compreender desafios empresariais, preservar investimentos tecnológicos existentes e conduzir a evolução de aplicações."
+  },
+  "brand_identity": {
+    "logo": {
+      "status": "To be created",
+      "concept": "Representar visualmente transição, evolução, conectividade, movimento ascendente e solidez tecnológica.",
+      "symbolism": {
+        "legacy": "Estabilidade, estrutura e confiabilidade.",
+        "innovation": "Movimento, transformação e crescimento.",
+        "connection": "Integração entre tecnologias, sistemas e processos.",
+        "salto": "Avanço, superação e progresso tecnológico."
+      },
+      "creative_direction": [
+        "Criar símbolo geométrico abstrato exclusivo.",
+        "Explorar formas que representem conexão e evolução.",
+        "Explorar interseções entre elementos estáveis e dinâmicos.",
+        "Utilizar movimento ascendente de maneira sutil.",
+        "Criar uma identidade visual reconhecível mesmo sem o nome da empresa."
+      ],
+      "avoid": [
+        "Engrenagens convencionais",
+        "Circuitos eletrônicos genéricos",
+        "Lâmpadas",
+        "Robôs",
+        "Ícones clichês de inteligência artificial",
+        "Símbolos excessivamente complexos",
+        "Reprodução de identidades de concorrentes"
+      ],
+      "compositions": [
+        "Símbolo + SALTO TECNOLOGIA",
+        "Símbolo isolado",
+        "Versão horizontal",
+        "Versão vertical",
+        "Versão monocromática",
+        "Versão para fundos claros",
+        "Versão para fundos escuros"
+      ],
+      "deliverables": [
+        "Logotipo principal",
+        "Logotipo secundário",
+        "Símbolo independente",
+        "Favicon",
+        "Arquivos SVG",
+        "Arquivos PNG",
+        "Manual de identidade visual"
+      ]
+    },
+    "color_palette": {
+      "direction": "Azul predominante com verde complementar",
+      "status": "Direção aprovada; tons finais sujeitos à validação visual",
+      "primary": {
+        "name": "Azul Institucional",
+        "hex": "#003366",
+        "meaning": "Confiança, estabilidade e tecnologia"
+      },
+      "secondary": {
+        "name": "Azul Cobalto",
+        "hex": "#0047AB",
+        "meaning": "Inteligência, modernidade e profissionalismo"
+      },
+      "light_blue": {
+        "name": "Azul Claro",
+        "hex": "#ADD8E6",
+        "meaning": "Clareza e leveza"
+      },
+      "accent": {
+        "name": "Verde Esmeralda",
+        "hex": "#00A86B",
+        "meaning": "Inovação, crescimento e renovação"
+      },
+      "alternative_accent": {
+        "name": "Verde Mar",
+        "hex": "#20B2AA"
+      },
+      "neutral": {
+        "white": "#FFFFFF",
+        "light_gray": "#F8FAFC",
+        "medium_gray": "#64748B",
+        "dark_gray": "#334155",
+        "black": "#0F172A"
+      },
+      "usage_rules": [
+        "Azul deve ser a cor predominante da identidade.",
+        "Verde deve funcionar como destaque complementar.",
+        "Não utilizar verde em excesso.",
+        "Utilizar neutros para equilíbrio e legibilidade.",
+        "Garantir contraste adequado entre texto e fundo.",
+        "Manter consistência entre site, apresentações e redes sociais."
+      ]
+    },
+    "typography": {
+      "direction": "Tipografia sem serifa, geométrica, tecnológica e minimalista",
+      "heading_candidates": [
+        "Montserrat",
+        "Lato",
+        "Poppins"
+      ],
+      "body_candidates": [
+        "Roboto",
+        "Noto Sans",
+        "Source Sans 3"
+      ],
+      "rules": [
+        "Selecionar uma combinação coerente de fontes.",
+        "Utilizar diferentes pesos para hierarquia.",
+        "Priorizar legibilidade.",
+        "Evitar fontes ornamentadas.",
+        "Evitar tipografia serifada."
+      ]
+    },
+    "visual_consistency": {
+      "principles": [
+        "Consistência",
+        "Versatilidade",
+        "Simplicidade",
+        "Legibilidade",
+        "Reconhecimento da marca",
+        "Aplicabilidade em diferentes mídias"
+      ],
+      "applications": [
+        "Website",
+        "Apresentações comerciais",
+        "Redes sociais",
+        "Cartões de visita",
+        "Papelaria",
+        "Materiais institucionais",
+        "Assinatura de e-mail"
+      ]
+    },
+    "imagery": {
+      "direction": "Visual moderno, profissional, minimalista e tecnológico",
+      "themes": [
+        "Fluxos de dados",
+        "Conectividade",
+        "Redes e integrações",
+        "Arquitetura de software",
+        "Transformação tecnológica",
+        "Colaboração profissional",
+        "Evolução de sistemas",
+        "Conexão entre legado e inovação"
+      ],
+      "visual_narrative": [
+        "Inovação: representar tecnologia e transformação.",
+        "Confiabilidade: transmitir estabilidade e profissionalismo.",
+        "Evolução: representar a passagem entre diferentes estágios tecnológicos.",
+        "Conectividade: demonstrar integração entre sistemas e processos."
+      ],
+      "avoid": [
+        "Fotografias genéricas sem contexto",
+        "Imagens artificiais excessivamente futuristas",
+        "Ilustrações desconectadas da identidade",
+        "Ícones com estilos inconsistentes"
+      ]
+    }
+  },
+  "services": [
+    {
+      "id": "technology-consulting",
+      "name": "Consultoria em Tecnologia",
+      "description": "Orientação estratégica e técnica para identificar oportunidades de evolução e definir soluções alinhadas aos objetivos empresariais."
+    },
+    {
+      "id": "custom-development",
+      "name": "Desenvolvimento de Software Sob Medida",
+      "description": "Desenvolvimento de sistemas personalizados considerando processos, necessidades e particularidades de cada organização."
+    },
+    {
+      "id": "legacy-maintenance",
+      "name": "Sustentação de Sistemas Legados",
+      "description": "Manutenção, correção e evolução de aplicações existentes, preservando regras de negócio e garantindo estabilidade operacional."
+    },
+    {
+      "id": "modernization",
+      "name": "Modernização Tecnológica",
+      "description": "Evolução gradual de sistemas e aplicações, conectando tecnologias existentes a arquiteturas e soluções modernas."
+    },
+    {
+      "id": "web-solutions",
+      "name": "Soluções Web",
+      "description": "Desenvolvimento de aplicações e plataformas digitais personalizadas para atender desafios empresariais."
+    },
+    {
+      "id": "integration",
+      "name": "APIs e Integrações",
+      "description": "Integração entre aplicações, serviços e plataformas para melhorar a comunicação e automatizar processos."
+    },
+    {
+      "id": "software-architecture",
+      "name": "Arquitetura e Engenharia de Software",
+      "description": "Aplicação de princípios de engenharia para criar soluções organizadas, seguras, testáveis e sustentáveis."
+    }
+  ],
+  "website": {
+    "type": "Premium Corporate Technology Website",
+    "design_references": [
+      "Linear",
+      "Vercel",
+      "Stripe",
+      "Thoughtworks"
+    ],
+    "design_principles": [
+      "Minimalismo tecnológico",
+      "Design sofisticado",
+      "Hierarquia visual clara",
+      "Espaços em branco",
+      "Tipografia consistente",
+      "Animações sutis",
+      "Componentes reutilizáveis",
+      "Responsividade"
+    ],
+    "navigation": [
+      {
+        "label": "Início",
+        "path": "/"
+      },
+      {
+        "label": "Sobre",
+        "path": "/sobre"
+      },
+      {
+        "label": "Consultoria",
+        "path": "/consultoria"
+      },
+      {
+        "label": "Soluções",
+        "path": "/solucoes"
+      },
+      {
+        "label": "Tecnologias",
+        "path": "/tecnologias"
+      },
+      {
+        "label": "Contato",
+        "path": "/contato"
+      }
+    ],
+    "pages": [
+      {
+        "name": "Home",
+        "path": "/",
+        "sections": [
+          "Hero institucional",
+          "Apresentação da Salto",
+          "A ponte entre o legado e o futuro",
+          "Serviços",
+          "Desafios empresariais",
+          "Diferenciais",
+          "Metodologia de trabalho",
+          "Setores atendidos",
+          "CTA comercial",
+          "Rodapé institucional"
+        ],
+        "hero": {
+          "headline": "Tecnologia que evolui. Engenharia que transforma.",
+          "subtitle": "Desenvolvemos soluções sob medida, modernizamos sistemas e garantimos a evolução contínua de aplicações que sustentam os negócios.",
+          "primary_cta": "Converse com nossos especialistas",
+          "secondary_cta": "Conheça nossas soluções"
+        }
+      },
+      {
+        "name": "Sobre",
+        "path": "/sobre",
+        "sections": [
+          "História institucional, mediante informações confirmadas",
+          "Apresentação da empresa",
+          "Missão",
+          "Visão",
+          "Valores",
+          "Filosofia de engenharia",
+          "Diferenciais"
+        ]
+      },
+      {
+        "name": "Consultoria",
+        "path": "/consultoria",
+        "sections": [
+          "Consultoria tecnológica",
+          "Diagnóstico de aplicações",
+          "Arquitetura de software",
+          "Planejamento de modernização",
+          "Qualidade de software",
+          "Segurança de aplicações"
+        ]
+      },
+      {
+        "name": "Soluções",
+        "path": "/solucoes",
+        "sections": [
+          "Desenvolvimento sob medida",
+          "Sustentação de sistemas legados",
+          "Modernização tecnológica",
+          "Aplicações web",
+          "APIs e integrações"
+        ]
+      },
+      {
+        "name": "Tecnologias",
+        "path": "/tecnologias",
+        "sections": [
+          "Backend",
+          "Frontend",
+          "Bancos de dados",
+          "Infraestrutura",
+          "DevOps",
+          "Qualidade e segurança"
+        ],
+        "rules": [
+          "Publicar somente tecnologias confirmadas pela empresa.",
+          "Não apresentar tecnologias como parcerias oficiais.",
+          "Não inventar certificações."
+        ]
+      },
+      {
+        "name": "Contato",
+        "path": "/contato",
+        "sections": [
+          "Apresentação comercial",
+          "Formulário de contato",
+          "E-mail, após definição",
+          "WhatsApp, após definição",
+          "Localização institucional",
+          "Política de privacidade"
+        ]
+      }
+    ]
+  },
+  "business_sectors": [
+    "Saúde",
+    "Educação",
+    "Logística",
+    "Finanças",
+    "Gestão pública"
+  ],
+  "company_information": {
+    "name": "Salto Tecnologia Ltda.",
+    "city": "Belo Horizonte",
+    "state": "Minas Gerais",
+    "country": "Brasil",
+    "domain": "saltotecnologia.com.br",
+    "email": null,
+    "whatsapp": null,
+    "address": null,
+    "social_media": [],
+    "rules": [
+      "Não inventar informações de contato.",
+      "Não inventar endereço.",
+      "Não afirmar que o domínio está registrado sem verificação.",
+      "Utilizar placeholders até a confirmação."
+    ]
+  },
+  "lead_generation": {
+    "objective": "Gerar oportunidades comerciais qualificadas.",
+    "channels": [
+      "Formulário institucional",
+      "E-mail após configuração",
+      "WhatsApp após configuração"
+    ],
+    "fields": [
+      {
+        "name": "name",
+        "required": true
+      },
+      {
+        "name": "company",
+        "required": false
+      },
+      {
+        "name": "email",
+        "required": true
+      },
+      {
+        "name": "phone",
+        "required": false
+      },
+      {
+        "name": "service",
+        "required": true
+      },
+      {
+        "name": "message",
+        "required": true
+      }
+    ],
+    "security": [
+      "Validação frontend e backend",
+      "Proteção contra spam",
+      "Rate limiting",
+      "Consentimento LGPD quando aplicável",
+      "Proteção de dados pessoais"
+    ]
+  },
+  "technical_requirements": {
+    "frontend": {
+      "preferred_stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "requirements": [
+        "Componentes reutilizáveis",
+        "Design responsivo",
+        "HTML semântico",
+        "Acessibilidade",
+        "SEO",
+        "Otimização de imagens",
+        "Performance"
+      ]
+    },
+    "backend": {
+      "preferred_stack": [
+        "Node.js",
+        "TypeScript"
+      ],
+      "requirements": [
+        "Criar backend apenas quando necessário.",
+        "Validar dados no servidor.",
+        "Utilizar variáveis de ambiente.",
+        "Implementar rate limiting.",
+        "Proteger credenciais."
+      ]
+    },
+    "architecture": [
+      "Clean Code",
+      "SOLID",
+      "Clean Architecture quando aplicável",
+      "Separation of Concerns",
+      "DRY",
+      "KISS",
+      "Baixo acoplamento",
+      "Alta coesão"
+    ],
+    "security": [
+      "Recomendações OWASP",
+      "Proteção XSS",
+      "Proteção CSRF quando aplicável",
+      "Validação e sanitização",
+      "HTTPS",
+      "Cabeçalhos de segurança",
+      "LGPD"
+    ],
+    "seo": [
+      "Meta title e description",
+      "Open Graph",
+      "Sitemap XML",
+      "Robots.txt",
+      "Canonical URLs",
+      "Schema.org",
+      "SEO local em Belo Horizonte",
+      "Conteúdo original"
+    ],
+    "accessibility": [
+      "Referência WCAG 2.2 AA",
+      "Navegação por teclado",
+      "Contraste adequado",
+      "Textos alternativos",
+      "Formulários acessíveis",
+      "Redução de movimento"
+    ],
+    "performance": [
+      "Core Web Vitals",
+      "Lazy loading",
+      "Otimização de imagens",
+      "Minimização de JavaScript",
+      "Cache",
+      "Carregamento eficiente"
+    ]
+  },
+  "agents": [
+    {
+      "role": "Brand Strategist",
+      "responsibilities": [
+        "Analisar o briefing.",
+        "Definir posicionamento.",
+        "Preservar a essência institucional.",
+        "Definir narrativa da marca."
+      ]
+    },
+    {
+      "role": "Brand Designer",
+      "responsibilities": [
+        "Criar logotipo.",
+        "Desenvolver identidade visual.",
+        "Definir aplicações da marca.",
+        "Criar manual de identidade."
+      ]
+    },
+    {
+      "role": "UI UX Designer",
+      "responsibilities": [
+        "Criar design system.",
+        "Desenvolver wireframes.",
+        "Definir experiência do usuário.",
+        "Desenvolver interfaces responsivas."
+      ]
+    },
+    {
+      "role": "Software Architect",
+      "responsibilities": [
+        "Definir arquitetura.",
+        "Analisar decisões técnicas.",
+        "Garantir manutenibilidade.",
+        "Documentar estrutura."
+      ]
+    },
+    {
+      "role": "Frontend Engineer",
+      "responsibilities": [
+        "Implementar páginas.",
+        "Criar componentes.",
+        "Garantir responsividade.",
+        "Implementar SEO."
+      ]
+    },
+    {
+      "role": "Backend Engineer",
+      "responsibilities": [
+        "Implementar processamento de formulários.",
+        "Criar validações.",
+        "Implementar segurança.",
+        "Integrar serviços quando necessário."
+      ]
+    },
+    {
+      "role": "QA Engineer",
+      "responsibilities": [
+        "Criar testes.",
+        "Validar navegação.",
+        "Testar formulários.",
+        "Validar responsividade.",
+        "Verificar segurança."
+      ]
+    },
+    {
+      "role": "SEO Specialist",
+      "responsibilities": [
+        "Definir estratégia SEO.",
+        "Otimizar conteúdo.",
+        "Implementar SEO técnico.",
+        "Trabalhar SEO local."
+      ]
+    }
+  ],
+  "development_workflow": [
+    "Ler integralmente o briefing institucional.",
+    "Analisar o repositório existente.",
+    "Identificar informações ausentes.",
+    "Apresentar proposta de identidade visual.",
+    "Criar logotipo e aplicações.",
+    "Apresentar design system.",
+    "Criar wireframes.",
+    "Obter aprovação visual.",
+    "Implementar as páginas institucionais.",
+    "Implementar funcionalidades.",
+    "Aplicar SEO e segurança.",
+    "Executar testes automatizados.",
+    "Validar acessibilidade e responsividade.",
+    "Documentar implantação."
+  ],
+  "content_governance": {
+    "mandatory_rules": [
+      "Não inventar clientes.",
+      "Não inventar parceiros.",
+      "Não inventar certificações.",
+      "Não inventar prêmios.",
+      "Não inventar depoimentos.",
+      "Não inventar cases.",
+      "Não inventar métricas.",
+      "Não inventar tempo de mercado.",
+      "Não inventar quantidade de colaboradores.",
+      "Não inventar resultados financeiros.",
+      "Não inventar tecnologias utilizadas.",
+      "Não alterar missão, visão e valores sem aprovação.",
+      "Não publicar contatos fictícios."
+    ],
+    "tone_of_voice": [
+      "Profissional",
+      "Consultivo",
+      "Técnico",
+      "Confiável",
+      "Objetivo",
+      "Orientado a negócios"
+    ]
+  },
+  "deliverables": [
+    "Identidade visual completa",
+    "Logotipo e variações",
+    "Manual de identidade visual",
+    "Paleta de cores",
+    "Tipografia institucional",
+    "Elementos gráficos",
+    "Design system",
+    "Wireframes",
+    "Site institucional completo",
+    "Páginas responsivas",
+    "Formulário de contato",
+    "SEO técnico",
+    "Segurança",
+    "Testes automatizados",
+    "Documentação técnica",
+    "Documentação de implantação"
+  ],
+  "acceptance_criteria": [
+    "A identidade deve refletir o briefing.",
+    "O azul deve ser predominante e o verde complementar.",
+    "O conceito de ponte entre legado e futuro deve ser perceptível.",
+    "O logotipo deve ser original.",
+    "O site deve ser responsivo.",
+    "Todas as páginas devem funcionar.",
+    "O formulário deve ser seguro.",
+    "Acessibilidade deve ser validada.",
+    "SEO deve estar implementado.",
+    "Não deve haver informações institucionais fictícias.",
+    "Os testes devem ser aprovados.",
+    "A documentação deve estar completa."
+  ],
+  "final_instruction": "Atue como uma equipe multidisciplinar de profissionais seniores em branding, design, arquitetura de software, desenvolvimento e marketing digital. Utilize o briefing_salto_tecnologia.pdf como referência institucional obrigatória. Crie uma identidade visual exclusiva e um site institucional premium para a Salto Tecnologia. O conceito central deve representar a empresa como a ponte entre o legado e o futuro. Valorize a experiência em desenvolvimento sob medida, sustentação de aplicações legadas, modernização e consultoria tecnológica. Utilize azul como cor predominante e verde como destaque complementar. Preserve missão, visão, valores, público-alvo e diferenciais definidos no briefing. Não invente informações. Solicite esclarecimentos sempre que necessário. Apresente cada etapa para validação antes de avançar. Entregue uma solução profissional, segura, acessível, testada e preparada para produção."
+}
+
