@@ -1,0 +1,8 @@
+# Configuração do Cloudflare Pages (site estático + Pages Functions em functions/)
+name = "saltotecnologia"
+pages_build_output_dir = "."
+compatibility_date = "2026-12-01"
+
+# Variáveis não secretas. O token da API fica como secret (ver docs/configuracao-email.md).
+[vars]
+CF_EMAIL_FROM = "contato@saltotecnologia.com.br"

@@ -1,0 +1,5 @@
+# Copie para .dev.vars (não versionado) para testar localmente com:
+#   npx wrangler pages dev
+# ATENÇÃO: com credenciais reais, o envio local dispara e-mails de verdade.
+CF_EMAIL_ACCOUNT_ID=seu-account-id
+CF_EMAIL_API_TOKEN=token-com-permissao-email-sending-edit

@@ -187,6 +187,7 @@ button, input, select, textarea { font: inherit; }
 .location small { color: rgba(255,255,255,.45); text-transform: uppercase; letter-spacing: 1.2px; font-size: 8px; }
 .location strong { margin-top: 4px; font-size: 12px; }
 .contact-form { display: grid; grid-template-columns: 1fr; gap: 18px; padding: 24px 20px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.11); }
+.form-honeypot { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 .contact-form label { display: grid; gap: 8px; color: rgba(255,255,255,.68); font-size: 10px; font-weight: 700; }
 .contact-form label:nth-last-of-type(2), .contact-form label:nth-last-of-type(3), .form-row, .form-submit, .form-status { grid-column: 1 / -1; }
 .form-row { display: grid; grid-template-columns: 1fr; gap: 18px; }
@@ -198,6 +199,7 @@ button, input, select, textarea { font: inherit; }
 .consent input { width: 13px; height: 13px; accent-color: var(--emerald); }
 .form-submit { width: 210px; border: 0; cursor: pointer; }
 .form-status { min-height: 18px; margin: 0; color: #75d6b2; font-size: 11px; }
+.form-status[data-state="error"] { color: #ffb4a2; }
 
 .footer { background: var(--white); color: var(--navy); border-top: 1px solid var(--line); }
 .footer-top { min-height: 170px; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 30px; border-bottom: 1px solid var(--line); }

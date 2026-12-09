@@ -28,18 +28,46 @@ const observer = new IntersectionObserver((entries) => {
 document.querySelectorAll(".reveal").forEach((element) => observer.observe(element));
 
 const form = document.querySelector(".contact-form");
-form?.addEventListener("submit", (event) => {
+form?.addEventListener("submit", async (event) => {
   event.preventDefault();
   const status = form.querySelector(".form-status");
+  const submitButton = form.querySelector('button[type="submit"]');
 
   if (!form.checkValidity()) {
     status.textContent = "Preencha os campos obrigatórios e confirme o consentimento.";
+    status.dataset.state = "error";
     form.reportValidity();
     return;
   }
 
-  status.textContent = "Formulário validado. A integração de envio será configurada antes da publicação.";
-  form.reset();
+  submitButton.disabled = true;
+  status.textContent = "Enviando sua mensagem...";
+  status.dataset.state = "pending";
+
+  try {
+    const response = await fetch(form.action, {
+      method: form.method,
+      body: new URLSearchParams(new FormData(form)),
+      headers: { Accept: "application/json" },
+    });
+    const result = await response.json();
+
+    if (!response.ok) {
+      status.textContent = result.message || "Não foi possível enviar sua mensagem. Tente novamente.";
+      status.dataset.state = "error";
+      return;
+    }
+
+    form.reset();
+    status.textContent = result.message || "Mensagem enviada. Obrigado pelo contato!";
+    status.dataset.state = "success";
+  } catch (error) {
+    console.error("Falha ao enviar o formulário de contato.", error);
+    status.textContent = "Não foi possível enviar sua mensagem agora. Tente novamente mais tarde.";
+    status.dataset.state = "error";
+  } finally {
+    submitButton.disabled = false;
+  }
 });
 
 document.getElementById("year").textContent = new Date().getFullYear();

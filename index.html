@@ -255,7 +255,11 @@
               <span><small>Localização</small><strong>Belo Horizonte — MG</strong></span>
             </div>
           </div>
-          <form class="contact-form reveal" novalidate>
+          <form class="contact-form reveal" action="/api/contact" method="post" novalidate>
+            <div class="form-honeypot" aria-hidden="true">
+              <label for="contact-website">Não preencha este campo</label>
+              <input id="contact-website" type="text" name="website" tabindex="-1" autocomplete="off" />
+            </div>
             <div class="form-row">
               <label>Seu nome *<input type="text" name="name" autocomplete="name" required /></label>
               <label>Empresa<input type="text" name="company" autocomplete="organization" /></label>
