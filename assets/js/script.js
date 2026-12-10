@@ -1,4 +1,28 @@
-const header = document.querySelector(".header");
+// Ao abrir os arquivos direto do disco (file://), links para pastas ("blog/") mostrariam
+// a listagem da pasta. Nesse caso, aponta-os para o index.html. No servidor nada muda.
+if (location.protocol === "file:") {
+  document.querySelectorAll("a[href]").forEach((link) => {
+    const url = new URL(link.getAttribute("href"), location.href);
+    if (url.protocol === "file:" && url.pathname.endsWith("/")) {
+      url.pathname += "index.html";
+      link.href = url.href;
+    }
+  });
+}
+
+// Ao chegar de outra página com âncora (ex.: /#contato), a rolagem suave do CSS é
+// interrompida durante o carregamento. Depois do load, pula direto para a seção.
+if (location.hash) {
+  window.addEventListener("load", () => {
+    const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (!target) return;
+    const root = document.documentElement;
+    root.style.scrollBehavior = "auto";
+    target.scrollIntoView({ block: "start" });
+    root.style.scrollBehavior = "";
+  });
+}
+
 const menuButton = document.querySelector(".menu-button");
 const nav = document.querySelector(".nav");
 

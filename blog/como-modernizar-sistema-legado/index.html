@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Como Modernizar um Sistema Legado sem Parar a Operação | Salto</title>
+    <meta name="description" content="Passo a passo para modernizar um sistema legado com segurança: diagnóstico, estratégia incremental, testes, migração de dados e desativação do sistema antigo." />
+    <link rel="canonical" href="https://saltotecnologia.com.br/blog/como-modernizar-sistema-legado/" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#003366" />
+    <meta name="color-scheme" content="light" />
+    <meta name="author" content="Salto Tecnologia Ltda." />
+    <meta property="og:title" content="Como Modernizar um Sistema Legado sem Parar a Operação | Salto" />
+    <meta property="og:description" content="Passo a passo para modernizar um sistema legado com segurança: diagnóstico, estratégia incremental, testes, migração de dados e desativação do sistema antigo." />
+    <meta property="og:type" content="article" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Salto Tecnologia" />
+    <meta property="og:url" content="https://saltotecnologia.com.br/blog/como-modernizar-sistema-legado/" />
+    <meta property="og:image" content="https://saltotecnologia.com.br/assets/images/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Salto Tecnologia — engenharia de software sob medida" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Como Modernizar um Sistema Legado sem Parar a Operação | Salto" />
+    <meta name="twitter:description" content="Passo a passo para modernizar um sistema legado com segurança: diagnóstico, estratégia incremental, testes, migração de dados e desativação do sistema antigo." />
+    <meta name="twitter:image" content="https://saltotecnologia.com.br/assets/images/og-image.png" />
+    <link rel="icon" href="../../assets/images/favicon.svg?v=2" type="image/svg+xml" />
+    <link rel="icon" href="../../assets/images/favicon-32x32.png?v=2" type="image/png" sizes="32x32" />
+    <link rel="icon" href="../../assets/images/favicon-16x16.png?v=2" type="image/png" sizes="16x16" />
+    <link rel="apple-touch-icon" href="../../assets/images/apple-touch-icon.png?v=2" sizes="180x180" />
+    <link rel="manifest" href="../../site.webmanifest" />
+    <link rel="preload" href="../../assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../../assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../../assets/css/styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "BlogPosting",
+            "@id": "https://saltotecnologia.com.br/blog/como-modernizar-sistema-legado/#article",
+            "headline": "Como modernizar um sistema legado sem parar a operação",
+            "description": "Passo a passo para modernizar um sistema legado com segurança: diagnóstico, estratégia incremental, testes, migração de dados e desativação do sistema antigo.",
+            "url": "https://saltotecnologia.com.br/blog/como-modernizar-sistema-legado/",
+            "mainEntityOfPage": "https://saltotecnologia.com.br/blog/como-modernizar-sistema-legado/",
+            "image": "https://saltotecnologia.com.br/assets/images/og-image.png",
+            "inLanguage": "pt-BR",
+            "datePublished": "2026-12-10",
+            "dateModified": "2026-12-10",
+            "wordCount": 581,
+            "author": {
+              "@type": "ProfessionalService",
+              "@id": "https://saltotecnologia.com.br/#organization",
+              "name": "Salto Tecnologia",
+              "url": "https://saltotecnologia.com.br/"
+            },
+            "publisher": {
+              "@type": "ProfessionalService",
+              "@id": "https://saltotecnologia.com.br/#organization",
+              "name": "Salto Tecnologia",
+              "url": "https://saltotecnologia.com.br/",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://saltotecnologia.com.br/assets/images/salto_tecnologia_logo.png"
+              }
+            },
+            "isPartOf": {
+              "@id": "https://saltotecnologia.com.br/blog/#blog"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Início",
+                "item": "https://saltotecnologia.com.br/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Blog",
+                "item": "https://saltotecnologia.com.br/blog/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Como modernizar um sistema legado",
+                "item": "https://saltotecnologia.com.br/blog/como-modernizar-sistema-legado/"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <header class="header header-static" id="top">
+      <div class="container nav-wrap">
+        <a class="brand" href="../../" aria-label="Salto Tecnologia - página inicial">
+          <img class="brand-logo" src="../../assets/images/salto_tecnologia_logo.svg" alt="Salto Tecnologia" width="190" height="50" />
+        </a>
+        <nav class="nav" aria-label="Navegação principal">
+          <a href="../../#sobre">Sobre</a>
+          <a href="../../#consultoria">Consultoria</a>
+          <a href="../../#solucoes">Soluções</a>
+          <a href="../../#tecnologias">Tecnologias</a>
+          <a href="../" aria-current="page">Blog</a>
+        </nav>
+        <a class="nav-cta" href="../../#contato">Fale conosco <span aria-hidden="true">↗</span></a>
+        <button class="menu-button" type="button" aria-label="Abrir menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Você está em">
+            <ol><li><a href="../../">Início</a></li><li><a href="../">Blog</a></li><li aria-current="page">Como modernizar um sistema legado</li></ol>
+          </nav>
+          <div class="eyebrow"><span></span> Modernização</div>
+          <h1>Como modernizar um sistema legado sem parar a operação</h1>
+          <p class="page-lead">Um passo a passo para evoluir sistemas antigos de forma gradual, preservando regras de negócio e reduzindo riscos.</p>
+          <div class="post-meta"><span>Por Salto Tecnologia</span><time datetime="2026-12-10">10 de dezembro de 2026</time><span>3 min de leitura</span></div>
+        </div>
+      </section>
+
+      <section class="page-body">
+        <div class="container page-layout">
+          <article class="prose">
+            <p>Todo sistema que dá certo vira legado um dia. Ele continua funcionando, mas fica cada vez mais difícil de manter: a tecnologia perde suporte, as mudanças ficam lentas e arriscadas, e poucas pessoas conhecem o código. A boa notícia é que modernizar não significa jogar tudo fora e recomeçar.</p>
+            
+            <h2>O que é um sistema legado</h2>
+            <p>Sistema legado é aquele que continua essencial para o negócio, mas foi construído com tecnologias, arquiteturas ou práticas que já não atendem às necessidades atuais. Idade, sozinha, não define um legado: o que pesa é a dificuldade de evoluir, integrar e manter o sistema com segurança.</p>
+            
+            <h2>Por que "reescrever do zero" costuma dar errado</h2>
+            <p>Substituir o sistema inteiro de uma vez parece a solução mais limpa, mas traz riscos conhecidos:</p>
+            <ul>
+              <li><strong>Regras de negócio escondidas</strong>: anos de ajustes estão no código e não em documentos, e se perdem na reescrita.</li>
+              <li><strong>Alvo em movimento</strong>: o negócio não para, e o sistema antigo continua recebendo mudanças enquanto o novo é construído.</li>
+              <li><strong>Valor só no fim</strong>: meses ou anos de investimento sem nenhum benefício para os usuários até a virada.</li>
+              <li><strong>Virada arriscada</strong>: trocar tudo de uma vez concentra o risco em um único momento.</li>
+            </ul>
+            
+            <h2>Modernização incremental, passo a passo</h2>
+            
+            <h3>1. Faça um diagnóstico honesto</h3>
+            <p>Mapeie a arquitetura atual, as tecnologias e suas versões, as integrações, o banco de dados, o histórico de incidentes e quem conhece cada parte do sistema. Identifique o que é crítico para o negócio e onde estão os maiores riscos.</p>
+            
+            <h3>2. Defina o objetivo da modernização</h3>
+            <p>Modernizar para quê? Reduzir custos de infraestrutura, eliminar riscos de segurança, ganhar velocidade de entrega, permitir integrações ou melhorar a experiência do usuário são objetivos diferentes, que levam a prioridades diferentes.</p>
+            
+            <h3>3. Crie uma rede de segurança</h3>
+            <p>Antes de mudar o sistema, garanta que é possível detectar se algo quebrou. Testes automatizados sobre os fluxos mais importantes, monitoramento de erros e comparação de resultados entre o sistema antigo e o novo dão segurança para avançar.</p>
+            
+            <h3>4. Substitua por partes</h3>
+            <p>Uma estratégia muito usada é envolver o sistema antigo com uma camada de integração e, a partir dela, redirecionar funcionalidades para novos módulos, uma de cada vez. Com o tempo, o novo cresce ao redor do antigo até que o legado possa ser desligado. Assim, cada etapa entrega valor e o risco fica distribuído.</p>
+            
+            <h3>5. Planeje a migração de dados</h3>
+            <p>Dados costumam ser o ativo mais valioso do sistema. Defina regras de conversão, limpe inconsistências, faça migrações de teste e valide os resultados com as áreas de negócio antes da migração definitiva.</p>
+            
+            <h3>6. Atualize também a forma de entregar software</h3>
+            <p>Pipelines de implantação automatizados, ambientes padronizados e monitoramento permitem publicar mudanças com frequência e segurança — e evitam que o novo sistema vire o próximo legado.</p>
+            
+            <h3>7. Desative o legado com cuidado</h3>
+            <p>Quando uma parte é totalmente substituída e validada, desligue o componente antigo, preserve o histórico necessário e atualize a documentação. Desligar o que não é mais usado também reduz custos e superfície de ataque.</p>
+            
+            <h2>Quando não modernizar</h2>
+            <p>Nem todo sistema antigo precisa mudar agora. Se ele é estável, seguro e atende ao negócio, pode ser mais vantajoso investir em <a href="../../sustentacao-de-sistemas-legados/">sustentação</a> e documentação, deixando a modernização para quando houver um motivo claro.</p>
+            
+            <h2>Conclusão</h2>
+            <p>Modernizar um sistema legado é um projeto de gestão de risco tanto quanto de tecnologia. Diagnóstico, objetivos claros, testes, substituição por partes e cuidado com os dados permitem evoluir sem parar a operação. Saiba como conduzimos esse trabalho em <a href="../../modernizacao-de-sistemas/">modernização de sistemas</a>.</p>
+          </article>
+          <aside class="page-aside">
+            <div class="aside-card">
+              <div class="eyebrow"><span></span> Vamos conversar</div>
+              <h2>Quer aplicar isso no seu sistema?</h2>
+              <p>Converse com nossos especialistas e receba uma avaliação do seu cenário.</p>
+              <a class="button button-primary" href="../../#contato">Fale com um especialista <span>↗</span></a>
+            </div>
+            <div class="aside-links">
+              <h2>Serviços</h2>
+              <ul><li><a href="../../desenvolvimento-de-software-sob-medida/">Desenvolvimento sob medida <span>→</span></a></li><li><a href="../../sustentacao-de-sistemas-legados/">Sustentação de sistemas legados <span>→</span></a></li><li><a href="../../modernizacao-de-sistemas/">Modernização de sistemas <span>→</span></a></li><li><a href="../../consultoria-em-tecnologia/">Consultoria e arquitetura <span>→</span></a></li><li><a href="../../apis-e-integracoes/">APIs e integrações <span>→</span></a></li></ul>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="page-cta">
+        <div class="container">
+          <div>
+            <div class="eyebrow"><span></span> Próximo passo</div>
+            <h2>Vamos planejar a sua modernização?</h2>
+            <p>Fazemos o diagnóstico do sistema atual e propomos um plano por etapas.</p>
+          </div>
+          <a class="button button-primary" href="../../#contato">Converse com nossos especialistas <span>↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-top">
+        <a class="brand footer-brand" href="../../" aria-label="Salto Tecnologia - página inicial">
+          <img class="brand-logo" src="../../assets/images/salto_tecnologia_logo.svg" alt="Salto Tecnologia" width="190" height="50" loading="lazy" />
+        </a>
+        <nav class="footer-nav" aria-label="Rodapé">
+          <a href="../../#sobre">Sobre</a><a href="../../#consultoria">Consultoria</a><a href="../../#solucoes">Soluções</a><a href="../../#tecnologias">Tecnologias</a><a href="../">Blog</a><a href="../../#contato">Contato</a>
+        </nav>
+      </div>
+      <nav class="container footer-services" aria-label="Serviços">
+        <a href="../../desenvolvimento-de-software-sob-medida/">Desenvolvimento sob medida</a><a href="../../sustentacao-de-sistemas-legados/">Sustentação de sistemas legados</a><a href="../../modernizacao-de-sistemas/">Modernização de sistemas</a><a href="../../consultoria-em-tecnologia/">Consultoria e arquitetura</a><a href="../../apis-e-integracoes/">APIs e integrações</a>
+      </nav>
+      <div class="container footer-bottom">
+        <p>© <span id="year">2026</span> Salto Tecnologia Ltda.</p>
+        <p class="footer-contact"><span>Belo Horizonte — MG, Brasil</span><a href="mailto:contato@saltotecnologia.com.br">contato@saltotecnologia.com.br</a></p>
+        <a href="#top">Voltar ao topo ↑</a>
+      </div>
+    </footer>
+    <script src="../../assets/js/script.js" defer></script>
+  </body>
+</html>

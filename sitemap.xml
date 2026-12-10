@@ -2,5 +2,42 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://saltotecnologia.com.br/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://saltotecnologia.com.br/desenvolvimento-de-software-sob-medida/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://saltotecnologia.com.br/sustentacao-de-sistemas-legados/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://saltotecnologia.com.br/modernizacao-de-sistemas/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://saltotecnologia.com.br/consultoria-em-tecnologia/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://saltotecnologia.com.br/apis-e-integracoes/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://saltotecnologia.com.br/blog/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://saltotecnologia.com.br/blog/quanto-custa-desenvolver-software-sob-medida/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://saltotecnologia.com.br/blog/como-modernizar-sistema-legado/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://saltotecnologia.com.br/blog/sustentacao-de-sistemas-o-que-e/</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
 </urlset>
