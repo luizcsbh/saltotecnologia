@@ -1,20 +1,8 @@
-# Cloudflare Worker: site estático (arquivos da raiz) + API do formulário (src/)
+# Cloudflare Worker só com arquivos estáticos (sem código de servidor).
+# O formulário de contato envia pelo FormSubmit (formsubmit.co); ver docs/configuracao-email.md.
 name = "saltotecnologia"
-main = "src/index.js"
 compatibility_date = "2026-12-01"
 
 # Arquivos públicos do site. O que não deve ser publicado está em .assetsignore.
 [assets]
 directory = "."
-binding = "ASSETS"
-run_worker_first = ["/api/*"]
-
-# Remetente dos e-mails do formulário (precisa ser do domínio habilitado no Email Service).
-[vars]
-CF_EMAIL_FROM = "site@saltotecnologia.com.br"
-
-# Envio nativo do Cloudflare Email Service: sem token de API.
-# Só permite enviar para o e-mail de contato da empresa.
-[[send_email]]
-name = "EMAIL"
-allowed_destination_addresses = ["contato@saltotecnologia.com.br"]

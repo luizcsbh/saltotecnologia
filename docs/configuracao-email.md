@@ -1,46 +1,59 @@
-# Configuração do envio de e-mail do formulário de contato
+# Envio do formulário de contato
 
-O formulário (`index.html`, `#contato`) envia um POST para `/api/contact`, tratado pela
-Pages Function `functions/api/contact.js`. A função valida os dados e envia o e-mail para
-`contato@saltotecnologia.com.br` pelo binding nativo do **Cloudflare Email Service**
-(`env.EMAIL.send`). Não há token de API nem secrets para cadastrar.
+O site é estático: não há servidor próprio. O formulário da home (`index.html`, `#contato`)
+envia as mensagens pelo **FormSubmit** (<https://formsubmit.co>), um serviço gratuito que
+repassa os dados por e-mail para `contato@saltotecnologia.com.br`.
 
-## Configuração (`wrangler.toml`)
+## Como funciona
 
-- `[[send_email]]` com `name = "EMAIL"`: libera o envio para a função. O destinatário fica
-  restrito a `contato@saltotecnologia.com.br` (`allowed_destination_addresses`).
-- `CF_EMAIL_FROM`: remetente, ex.: `site@saltotecnologia.com.br`. Precisa ser do domínio
-  habilitado no Email Service.
+- O `action` do formulário é `https://formsubmit.co/contato@saltotecnologia.com.br`.
+- Com JavaScript (caso normal), `assets/js/script.js` envia para o mesmo endereço com `/ajax/`
+  (`https://formsubmit.co/ajax/...`). O visitante não sai da página e vê a mensagem de sucesso
+  ou de erro abaixo do botão.
+- Sem JavaScript, o navegador envia o formulário normalmente; o FormSubmit pode mostrar um
+  captcha e depois volta para `https://saltotecnologia.com.br/#contato` (campo `_next`).
 
-Se o binding ou o remetente faltarem, a função responde 503 ("O envio de mensagens não está
-disponível no momento"). Se o envio falhar (domínio não habilitado, limite atingido etc.), ela
-responde 503 e registra o código do erro no log (`npx wrangler pages deployment tail`).
+Campos de controle (ocultos) usados pelo FormSubmit:
 
-## Pré-requisitos no painel da Cloudflare
+| Campo | Para que serve |
+|---|---|
+| `_subject` | Assunto do e-mail recebido. |
+| `_template` | `table`: os dados chegam organizados em tabela. |
+| `_next` | Página para onde o visitante volta no envio sem JavaScript. |
+| `_honey` | Armadilha contra robôs: campo escondido; se vier preenchido, o envio é descartado. |
 
-1. **DNS na Cloudflare** — o domínio `saltotecnologia.com.br` precisa usar o DNS da Cloudflare.
-2. **Habilitar o domínio para envio** — *Compute > Email Service > Email Sending > Onboard Domain*.
-   A Cloudflare cria os registros SPF/DKIM/MX em `cf-bounce.saltotecnologia.com.br` e um DMARC
-   (`p=reject`) em `_dmarc` se ainda não existir. A propagação leva de 5 min a algumas horas.
-3. **Destinatário** — no plano Workers Free só é possível enviar para endereços de destino
-   verificados (verifique `contato@saltotecnologia.com.br` em *Email Routing > Destination addresses*).
-   No plano Workers Paid há 3.000 envios/mês incluídos.
+O campo `email` vira automaticamente o "Responder para" do e-mail recebido: basta clicar em
+**Responder** para falar com o visitante.
+
+## Ativação (uma vez só)
+
+1. Publique o site e envie uma mensagem de teste pelo formulário.
+2. O FormSubmit manda para `contato@saltotecnologia.com.br` um e-mail com o botão
+   **Activate Form**. Clique nele. Até a ativação, o formulário mostra a mensagem de erro e
+   nada é entregue.
+3. Envie outra mensagem de teste e confira se chegou.
+
+Opcional: depois de ativar, o FormSubmit informa um endereço alternativo (uma sequência
+aleatória) que pode substituir o e-mail no `action` do formulário, para não deixar
+`contato@saltotecnologia.com.br` visível no código da página.
+
+## Observações
+
+- Os dados digitados pelo visitante passam pelo FormSubmit antes de chegar ao e-mail da empresa.
+- Se as mensagens pararem de chegar, confira a caixa de spam e o status do serviço em
+  <https://formsubmit.co>.
 
 ## Publicação
 
-Publique só os arquivos do site (sem `docs/`), a partir de uma pasta com `index.html`, `assets/`,
-`functions/`, `robots.txt`, `sitemap.xml`, `site.webmanifest`, `salto-logo-assinatura.png` e
-`wrangler.toml`:
+O site é publicado como um Worker da Cloudflare só com arquivos estáticos (`wrangler.toml`).
+Tudo na raiz é publicado, exceto o que está em `.assetsignore` (por exemplo, `docs/`).
 
 ```
-npx wrangler pages deploy
+npx wrangler deploy
 ```
 
 ## Teste local
 
-```
-npx wrangler pages dev
-```
-
-Abra http://localhost:8788/#contato e envie o formulário. Localmente o envio é **simulado**:
-nenhum e-mail sai, e o conteúdo aparece no terminal do wrangler (linha `send_email binding called`).
+Abra o site por um servidor local (por exemplo, o WAMP em `http://localhost/saltotecnologia/`)
+ou com `npx wrangler dev`. O envio funciona também localmente, porque vai direto para o
+FormSubmit; antes da ativação, a resposta é a mensagem de erro.

@@ -1,3 +1,12 @@
+// Manifesto do app: só por http(s). Abrindo o arquivo direto (file://), o navegador
+// bloqueia o pedido e mostraria erro no console.
+if (location.protocol !== "file:" && document.currentScript) {
+  const manifest = document.createElement("link");
+  manifest.rel = "manifest";
+  manifest.href = new URL("../../site.webmanifest", document.currentScript.src).href;
+  document.head.append(manifest);
+}
+
 // Ao abrir os arquivos direto do disco (file://), links para pastas ("blog/") mostrariam
 // a listagem da pasta. Nesse caso, aponta-os para o index.html. No servidor nada muda.
 if (location.protocol === "file:") {
@@ -69,21 +78,23 @@ form?.addEventListener("submit", async (event) => {
   status.dataset.state = "pending";
 
   try {
-    const response = await fetch(form.action, {
-      method: form.method,
-      body: new URLSearchParams(new FormData(form)),
+    // FormSubmit: o mesmo endereço do action, com /ajax/, responde em JSON sem sair da página.
+    const ajaxUrl = form.action.replace("formsubmit.co/", "formsubmit.co/ajax/");
+    const response = await fetch(ajaxUrl, {
+      method: "POST",
+      body: new FormData(form),
       headers: { Accept: "application/json" },
     });
-    const result = await response.json();
+    const result = await response.json().catch(() => ({}));
 
-    if (!response.ok) {
-      status.textContent = result.message || "Não foi possível enviar sua mensagem. Tente novamente.";
+    if (!response.ok || String(result.success) !== "true") {
+      status.textContent = "Não foi possível enviar sua mensagem. Tente novamente ou escreva para contato@saltotecnologia.com.br.";
       status.dataset.state = "error";
       return;
     }
 
     form.reset();
-    status.textContent = result.message || "Mensagem enviada. Obrigado pelo contato!";
+    status.textContent = "Mensagem enviada. Obrigado pelo contato!";
     status.dataset.state = "success";
   } catch (error) {
     console.error("Falha ao enviar o formulário de contato.", error);

@@ -39,9 +39,6 @@
     <link rel="icon" href="assets/images/favicon-16x16.png?v=2" type="image/png" sizes="16x16" />
     <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png?v=2" sizes="180x180" />
     <link rel="mask-icon" href="assets/images/pinned-tab.svg" color="#003366" />
-    <link rel="manifest" href="site.webmanifest" />
-    <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="assets/css/styles.css" />
     <script type="application/ld+json">
       {
@@ -297,21 +294,25 @@
               <span><small>E-mail</small><strong><a href="mailto:contato@saltotecnologia.com.br">contato@saltotecnologia.com.br</a></strong></span>
             </div>
           </div>
-          <form class="contact-form reveal" action="/api/contact" method="post" novalidate>
+          <!-- Envio pelo FormSubmit (formsubmit.co): página estática, sem servidor próprio. Ver docs/configuracao-email.md -->
+          <form class="contact-form reveal" action="https://formsubmit.co/contato@saltotecnologia.com.br" method="post" novalidate>
+            <input type="hidden" name="_subject" value="Novo contato pelo site — Salto Tecnologia" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="hidden" name="_next" value="https://saltotecnologia.com.br/#contato" />
             <div class="form-honeypot" aria-hidden="true">
               <label for="contact-website">Não preencha este campo</label>
-              <input id="contact-website" type="text" name="website" tabindex="-1" autocomplete="off" />
+              <input id="contact-website" type="text" name="_honey" tabindex="-1" autocomplete="off" />
             </div>
             <div class="form-row">
-              <label>Seu nome *<input type="text" name="name" autocomplete="name" required /></label>
-              <label>Empresa<input type="text" name="company" autocomplete="organization" /></label>
+              <label>Seu nome *<input type="text" name="nome" autocomplete="name" maxlength="120" required /></label>
+              <label>Empresa<input type="text" name="empresa" autocomplete="organization" maxlength="120" /></label>
             </div>
             <div class="form-row">
-              <label>E-mail *<input type="email" name="email" autocomplete="email" required /></label>
-              <label>Telefone<input type="tel" name="phone" autocomplete="tel" /></label>
+              <label>E-mail *<input type="email" name="email" autocomplete="email" maxlength="254" required /></label>
+              <label>Telefone<input type="tel" name="telefone" autocomplete="tel" maxlength="50" /></label>
             </div>
             <label>Como podemos ajudar? *
-              <select name="service" required>
+              <select name="servico" required>
                 <option value="">Selecione uma opção</option>
                 <option>Consultoria em Tecnologia</option>
                 <option>Desenvolvimento de Software Sob Medida</option>
@@ -320,8 +321,8 @@
                 <option>APIs e Integrações</option>
               </select>
             </label>
-            <label>Mensagem *<textarea name="message" rows="4" required></textarea></label>
-            <label class="consent"><input type="checkbox" name="consent" required /><span>Concordo com o uso dos dados informados para retorno desta solicitação.</span></label>
+            <label>Mensagem *<textarea name="mensagem" rows="4" maxlength="5000" required></textarea></label>
+            <label class="consent"><input type="checkbox" name="consentimento" value="Sim" required /><span>Concordo com o uso dos dados informados para retorno desta solicitação.</span></label>
             <button class="button button-primary form-submit" type="submit">Enviar solicitação <span>↗</span></button>
             <p class="form-status" role="status" aria-live="polite"></p>
           </form>
